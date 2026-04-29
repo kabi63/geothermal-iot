@@ -1,0 +1,228 @@
+{
+  "last_updated": "2026-04-29T10:30:00Z",
+  "site": "Olkaria Geothermal Complex",
+  "equipment": [
+    {
+      "id": "TRB-OLK1-01",
+      "name": "Turbine Unit 1",
+      "type": "turbine",
+      "plant": "Olkaria I",
+      "latitude": -0.8835,
+      "longitude": 36.2918,
+      "height": 2100,
+      "status": "running",
+      "data": {
+        "power_output_mw": 15.2,
+        "rpm": 3000,
+        "steam_inlet_temp_c": 185,
+        "steam_inlet_pressure_bar": 6.5,
+        "exhaust_temp_c": 45,
+        "vibration_mm_s": 2.1,
+        "efficiency_percent": 92.3
+      }
+    },
+    {
+      "id": "TRB-OLK1-02",
+      "name": "Turbine Unit 2",
+      "type": "turbine",
+      "plant": "Olkaria I",
+      "latitude": -0.8838,
+      "longitude": 36.2922,
+      "height": 2100,
+      "status": "running",
+      "data": {
+        "power_output_mw": 15.0,
+        "rpm": 3000,
+        "steam_inlet_temp_c": 183,
+        "steam_inlet_pressure_bar": 6.3,
+        "exhaust_temp_c": 46,
+        "vibration_mm_s": 1.8,
+        "efficiency_percent": 91.7
+      }
+    },
+    {
+      "id": "TRB-OLK1-03",
+      "name": "Turbine Unit 3",
+      "type": "turbine",
+      "plant": "Olkaria I",
+      "latitude": -0.8841,
+      "longitude": 36.2926,
+      "height": 2100,
+      "status": "warning",
+      "data": {
+        "power_output_mw": 12.8,
+        "rpm": 2985,
+        "steam_inlet_temp_c": 178,
+        "steam_inlet_pressure_bar": 5.8,
+        "exhaust_temp_c": 52,
+        "vibration_mm_s": 4.7,
+        "efficiency_percent": 85.1
+      }
+    },
+    {
+      "id": "WH-OLK1-21",
+      "name": "Well OW-21",
+      "type": "wellhead",
+      "plant": "Olkaria I",
+      "latitude": -0.8820,
+      "longitude": 36.2910,
+      "height": 2105,
+      "status": "running",
+      "data": {
+        "wellhead_temp_c": 295,
+        "wellhead_pressure_bar": 62.5,
+        "flow_rate_kg_s": 45.2,
+        "enthalpy_kj_kg": 2680,
+        "steam_fraction": 0.82,
+        "depth_m": 2200
+      }
+    },
+    {
+      "id": "WH-OLK1-22",
+      "name": "Well OW-22",
+      "type": "wellhead",
+      "plant": "Olkaria I",
+      "latitude": -0.8815,
+      "longitude": 36.2935,
+      "height": 2108,
+      "status": "running",
+      "data": {
+        "wellhead_temp_c": 310,
+        "wellhead_pressure_bar": 68.1,
+        "flow_rate_kg_s": 52.8,
+        "enthalpy_kj_kg": 2750,
+        "steam_fraction": 0.85,
+        "depth_m": 2500
+      }
+    },
+    {
+      "id": "WH-OLK1-23",
+      "name": "Well OW-23",
+      "type": "wellhead",
+      "plant": "Olkaria I",
+      "latitude": -0.8850,
+      "longitude": 36.2905,
+      "height": 2095,
+      "status": "critical",
+      "data": {
+        "wellhead_temp_c": 185,
+        "wellhead_pressure_bar": 28.3,
+        "flow_rate_kg_s": 12.1,
+        "enthalpy_kj_kg": 1890,
+        "steam_fraction": 0.45,
+        "depth_m": 1800
+      }
+    },
+    {
+      "id": "SEP-OLK1-01",
+      "name": "Separator S-1",
+      "type": "separator",
+      "plant": "Olkaria I",
+      "latitude": -0.8830,
+      "longitude": 36.2920,
+      "height": 2100,
+      "status": "running",
+      "data": {
+        "inlet_pressure_bar": 12.5,
+        "outlet_steam_pressure_bar": 6.5,
+        "outlet_brine_temp_c": 165,
+        "steam_quality_percent": 99.2,
+        "flow_rate_kg_s": 85.0,
+        "separation_efficiency": 98.5
+      }
+    },
+    {
+      "id": "CT-OLK1-01",
+      "name": "Cooling Tower CT-1",
+      "type": "cooling_tower",
+      "plant": "Olkaria I",
+      "latitude": -0.8845,
+      "longitude": 36.2930,
+      "height": 2098,
+      "status": "running",
+      "data": {
+        "inlet_water_temp_c": 45,
+        "outlet_water_temp_c": 28,
+        "ambient_temp_c": 22,
+        "fan_speed_rpm": 120,
+        "humidity_percent": 65,
+        "water_flow_m3_h": 1200
+      }
+    },
+    {
+      "id": "TRB-OLK2-01",
+      "name": "Turbine A",
+      "type": "turbine",
+      "plant": "Olkaria II",
+      "latitude": -0.8898,
+      "longitude": 36.2975,
+      "height": 2100,
+      "status": "running",
+      "data": {
+        "power_output_mw": 35.0,
+        "rpm": 3000,
+        "steam_inlet_temp_c": 190,
+        "steam_inlet_pressure_bar": 7.0,
+        "exhaust_temp_c": 43,
+        "vibration_mm_s": 1.5,
+        "efficiency_percent": 94.1
+      }
+    },
+    {
+      "id": "TRB-OLK2-02",
+      "name": "Turbine B",
+      "type": "turbine",
+      "plant": "Olkaria II",
+      "latitude": -0.8902,
+      "longitude": 36.2982,
+      "height": 2100,
+      "status": "running",
+      "data": {
+        "power_output_mw": 35.5,
+        "rpm": 3000,
+        "steam_inlet_temp_c": 192,
+        "steam_inlet_pressure_bar": 7.2,
+        "exhaust_temp_c": 42,
+        "vibration_mm_s": 1.3,
+        "efficiency_percent": 94.8
+      }
+    },
+    {
+      "id": "TRB-OLK2-03",
+      "name": "Turbine C",
+      "type": "turbine",
+      "plant": "Olkaria II",
+      "latitude": -0.8905,
+      "longitude": 36.2988,
+      "height": 2100,
+      "status": "maintenance",
+      "data": {
+        "power_output_mw": 0,
+        "rpm": 0,
+        "steam_inlet_temp_c": 25,
+        "steam_inlet_pressure_bar": 0,
+        "exhaust_temp_c": 25,
+        "vibration_mm_s": 0,
+        "efficiency_percent": 0
+      }
+    },
+    {
+      "id": "PIPE-OLK1-MAIN",
+      "name": "Main Steam Pipeline",
+      "type": "pipeline",
+      "plant": "Olkaria I",
+      "latitude": -0.8828,
+      "longitude": 36.2915,
+      "height": 2102,
+      "status": "running",
+      "data": {
+        "flow_rate_kg_s": 120.5,
+        "pressure_bar": 8.2,
+        "temperature_c": 175,
+        "corrosion_rate_mm_yr": 0.02,
+        "pipe_diameter_mm": 600,
+        "insulation_status": "good"
+      }
+    }
+  ]
+}
